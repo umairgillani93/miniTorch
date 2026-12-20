@@ -3,16 +3,7 @@
 #include <string.h>
 
 int main()  {
-	char *name[2] = {
-		"umair", "someafricanname"
-	};
-
-	for (int i = 0; i < 2; i++) {
-		for (int j = 0; j < strlen(name[i]); j++) {
-			printf("%c ", name[i][j]);
-		}
-		printf("\n");
-	}
- 	return 0;
+	print("Commit check\n");
+	return 0;
 }
 
